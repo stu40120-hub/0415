@@ -1,0 +1,53 @@
+/* --- 變數設定 (方便統一修改顏色) --- */
+:root {
+    background-color: rgb(187, 203, 211);
+    --card-bg: #ffffff;           /* 卡片白 */
+}
+
+/* --- 全局基礎設定 --- */
+.kitty-main {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding-bottom: 60px;
+}
+
+.kitty-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 20px;
+}
+
+
+
+.section-desc {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 40px;
+}
+
+/*  專長卡片 (Skills) --- */
+.skills-section {
+    margin-top: 20px;
+}
+
+.skills-container {
+    display: grid;
+    gap: 30px;
+}
+
+.skill-card {
+    background: var(--card-bg);
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+/* --- RWD 媒體查詢 --- */
+@media screen and (max-width: 768px) {
+    .skill-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

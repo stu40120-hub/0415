@@ -1,0 +1,208 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+h1{
+    color: rgb(74, 191, 204);
+}
+body{
+    background-color: rgb(187, 203, 211);
+}
+header,main,aside,footer{
+    margin:20px;
+}
+header {
+    margin: auto;
+    width: 80%;
+    height: 150px;
+    background-color: rgb(190, 208, 153);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    margin-top: 20px;
+    padding: 0; /* 建議歸零 ul 的預設內距 */
+}
+
+nav ul li {
+    margin: 0 30px;
+    list-style: none;
+    font-size: 1.3em;
+}
+
+/* --- 以下是新增與修改的動畫特效部分 --- */
+
+/* 設定連結的基本樣式 */
+nav ul li a {
+    text-decoration: none; /* 移除預設的藍色底線 */
+    color: #5d4037;       /* 改成深咖啡色，搭配你的米色背景 */
+    position: relative;    /* 為了讓下面的動畫線條定位 */
+    padding-bottom: 5px;   /* 留一點空間給底線 */}
+
+main{
+    width: 75%;
+    background-color: rgb(197, 230, 219);
+    padding: 20px;
+}
+.b1{
+    display: flex;
+    margin: 20px 0;/*margin:上 下 左右*/
+    align-items: center;
+}
+.b1:nth-of-type(2){
+    flex-direction: row-reverse;
+}
+.b1:nth-of-type(1){
+    margin-right: 20px;
+}
+.b1:nth-of-type(2){
+    margin-left: 20px;
+}
+.b1 img{
+    width: 50%;
+    display: block;
+}
+
+.newsDiv{
+    margin: 20px 0;
+    display: flex;
+}
+.newsImg{
+    width: 100px;
+    height:100px;
+    background-color: aliceblue;
+    overflow: hidden;
+}
+.newsTxt{
+    width: 100%;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.newsTxt button{
+    width: 100px;
+    margin-left: auto;
+}
+.newsImg img{
+    width: 120%;
+    position: relative;
+}
+.newsDiv:nth-of-type(1) img{
+    left: -10px;
+}
+.newsDiv:nth-of-type(2) img{
+    left: -20px;
+}
+.newsDiv:nth-of-type(3) img{
+    width: 125%;
+}
+.newsDiv:nth-of-type(4) img{
+    top: 50px;
+}
+
+aside{
+    width: 25%;
+    height: 400px;
+    background-color: rgb(138, 184, 201);
+}
+#photo{
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 150px;
+}
+#photo img{
+    width: 100%;
+    position: relative;
+    /*top: px;*/
+    bottom: 4px;
+    /*left: px;*/
+    right: 2px;
+}
+aside p{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.18em;
+}
+#a_text{
+    padding: 0 20px;
+}
+footer{
+    margin: auto;
+    width: 80%;
+    height: 150px;
+    background-color: rgb(220, 231, 216);
+}
+#box1{
+    margin: auto;
+    width: 80%;
+    display: flex;
+    align-items: flex-start;
+}
+/* --- RWD 媒體查詢 --- */
+@media screen and (max-width: 768px) {
+    header, footer, #box1 {
+        width: 95%;
+    }
+
+    header {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    #box1 {
+        flex-direction: column;
+    }
+
+    aside, main {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    aside {
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .b1 {
+        flex-direction: column !important;
+    }
+
+    .b1 img {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .newsDiv {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsImg {
+        margin-bottom: 15px;
+    }
+
+    .newsTxt {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .newsTxt button {
+        margin: 10px auto 0;
+    }
+}

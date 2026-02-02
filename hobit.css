@@ -1,0 +1,23 @@
+/* --- 基礎設定 --- */
+:root {
+    --bg-cream: #fffaf0;         /* 奶油色背景 */
+  }
+  
+  /* --- 版面配置 --- */
+  .kitty-section {
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--kitty-text);
+    line-height: 1.8;
+  }
+  
+  /* 限制內容寬度並置中 */
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  /* 交替背景色：偶數區塊使用奶油色 */
+  .alt-bg {
+    background-color: var(--bg-cream);
+  }

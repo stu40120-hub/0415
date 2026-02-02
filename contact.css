@@ -1,0 +1,64 @@
+/* 基礎設定 & 變數 */
+:root {
+    --btn-blue: #1890D6; /* 按鈕藍色 */
+    --input-bg: #FFFFFF;
+  }
+  
+  /* Section 區塊樣式 */
+  .contact-form-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* 網格佈局 (兩欄式) */
+  .fields-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 左右兩欄 */
+    gap: 20px; /* 欄位間距 */
+    margin-bottom: 20px;
+  }
+  
+  /* 單個輸入框外層容器 */
+  .input-wrapper {
+    background-color: var(--input-bg);
+    height: 60px; /* 設定固定高度讓版面整齊 */
+    display: flex;
+    align-items: center; /* 垂直置中 */
+  }
+  
+  label {
+    color: var(--text-blue);
+    font-weight: 500;
+    font-size: 16px;
+    min-width: 90px; /* 固定標籤寬度，確保對齊 */
+  }
+  
+  /* 輸入框與下拉選單區域 */
+  .input-field {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+  }
+
+  
+  /* 多行輸入框 (Textarea) 特別處理 */
+  .input-wrapper.textarea-wrapper {
+    align-items: flex-start; /* 讓標籤靠上對齊 */
+  }
+  
+
+/* --- RWD 媒體查詢 --- */
+@media screen and (max-width: 768px) {
+    .fields-grid {
+        grid-template-columns: 1fr;
+    }
+}
